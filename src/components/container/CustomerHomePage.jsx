@@ -559,26 +559,7 @@ const CustomerHomePage = () => {
     setActiveBus(index);
   };
 
-  if (
-    isLoading ||
-    routeIsLoading ||
-    busTypeIsLoading ||
-    busDepartureTimeIsLoading ||
-    cityIsLoading ||
-    reserveIsLoading ||
-    reserveSeatIsLoading
-  )
-    return <LoadingPage />;
-  if (
-    isError ||
-    routeIsError ||
-    busTypeIsError ||
-    busDepartureTimeIsError ||
-    cityIsError ||
-    reserveIsError ||
-    reserveSeatIsError
-  )
-    return <ErrorPage />;
+  
   return (
     <div
       style={{
